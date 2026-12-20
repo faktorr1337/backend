@@ -74,4 +74,4 @@ def update_task(task_id: int, task: TaskCreate):
     cursor.close()
     conn.close()
     return {"id": task_id, "title": task.title, "done": task.done}
-# это изменение в ветке feature/new-endpoint
+# это изменение в ветке feature/new-endpointgit 
